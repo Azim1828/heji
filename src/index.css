@@ -1,0 +1,50 @@
+/* Import premium geometric sans font */
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Exo 2', sans-serif;
+
+  /* Deep luxury background */
+  --color-background: #0C0C0D;
+  --color-foreground: #E5C77C;
+
+  /* Elegant card design */
+  --color-card: #1A1A1C;
+  --color-card-foreground: #E5C77C;
+
+  /* Popover and surfaces */
+  --color-popover: #151517;
+  --color-popover-foreground: #E5C77C;
+
+  /* Primary colors (gold + dark navy) */
+  --color-primary: #D4AF37; /* Royal gold */
+  --color-primary-foreground: #0C0C0D;
+
+  /* Secondary (dark navy blend) */
+  --color-secondary: #14213D;
+  --color-secondary-foreground: #E5C77C;
+
+  /* Muted metallic tones */
+  --color-muted: #8B8C89;
+  --color-muted-foreground: #E5C77C;
+
+  /* Accent (warm bronze shimmer) */
+  --color-accent: #B8860B;
+  --color-accent-foreground: #0C0C0D;
+
+  /* Borders & highlights */
+  --color-border: #3A3A3D;
+  --color-input: #3A3A3D;
+  --color-ring: #D4AF37;
+
+  --radius: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background: radial-gradient(circle at center, #0C0C0D 0%, #000000 100%);
+  }
+}
